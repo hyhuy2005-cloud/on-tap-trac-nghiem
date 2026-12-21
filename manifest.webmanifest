@@ -1,0 +1,25 @@
+{
+  "name": "Ôn tập trắc nghiệm",
+  "short_name": "Ôn tập trắc nghiệm",
+  "description": "Thư viện ôn tập trắc nghiệm đa bộ đề HTML ngoại tuyến",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0B0C",
+  "theme_color": "#0B0B0C",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
